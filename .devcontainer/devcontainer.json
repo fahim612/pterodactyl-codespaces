@@ -1,0 +1,15 @@
+{
+  "name": "Pterodactyl Panel",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "features": {
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {},
+    "ghcr.io/devcontainers/features/node:1": {}
+  },
+  "postCreateCommand": "bash -c 'curl -sSL https://install.pterodactyl.io | bash -s -- -b panel'",
+  "customizations": {
+    "vscode": {
+      "extensions": ["ms-vscode-remote.remote-containers"]
+    }
+  },
+  "forwardPorts": [80, 443, 25565]
+}
